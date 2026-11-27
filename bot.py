@@ -18,7 +18,7 @@ from telebot.types import InlineKeyboardMarkup, InlineKeyboardButton
 # ==========================================
 # CONFIGURATION
 # ==========================================
-BOT_TOKEN = "9078572432:AAFLQj4eUJA_Yr4mUDaog4_IUrRQYEkpsng"
+BOT_TOKEN = "9071346261:AAFovrA46zYTusm0gqW-1Qz8YoQ7kdLFfzM"
 OWNER_ID = 8684812026  # Replace with your numeric Telegram User ID
 
 MANAGEMENT_FILE = "management.json"
